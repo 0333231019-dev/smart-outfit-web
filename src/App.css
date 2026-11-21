@@ -2,6 +2,58 @@
   min-height: 100vh;
 }
 
+.flow-header {
+  max-width: 1320px;
+  color: #24352e;
+  background: #faf9f6;
+}
+
+.flow-header h1 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(24px, 3vw, 32px);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+}
+
+.flow-tabs {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 18px;
+  border-bottom: 1px solid #e8e5de;
+}
+
+.flow-tabs button {
+  min-width: 140px;
+  padding: 10px 14px 12px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  color: #9a9b94;
+  background: transparent;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  transition: color 160ms ease, border-color 160ms ease;
+}
+
+.flow-tabs button:hover {
+  color: #24352e;
+}
+
+.flow-tabs button.is-active {
+  border-bottom-color: #c7784f;
+  color: #24352e;
+}
+
+@media (max-width: 600px) {
+  .flow-tabs button {
+    min-width: 0;
+    flex: 1;
+    padding: 10px 4px 12px;
+    font-size: 11px;
+  }
+}
+
 .storefront {
   width: min(100% - 88px, 1320px);
   margin: 0 auto;

@@ -152,7 +152,9 @@ const Level3_Suggestions = ({
   const itemsToDisplay =
     Array.isArray(suggestions) && suggestions.length > 0
       ? suggestions
-      : FALLBACK_BY_PROFILE[matchedKey];
+      : typeof profile === 'object' && profile !== null && Array.isArray(profile.suggestedItems) && profile.suggestedItems.length > 0
+        ? profile.suggestedItems
+        : FALLBACK_BY_PROFILE[matchedKey];
 
   const handleToggleItem = (item) => {
     setStatusMessage(null);
