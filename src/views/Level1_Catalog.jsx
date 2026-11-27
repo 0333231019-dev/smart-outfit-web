@@ -10,7 +10,7 @@ const products = [
     rating: '4.9',
     badge: 'MÁS VENDIDO',
     image:
-      'https://unsplash.com',
+      'https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&q=85',
   },
   {
     id: 'sneakers-retro',
@@ -20,7 +20,7 @@ const products = [
     rating: '4.8',
     badge: 'NUEVO',
     image:
-      'https://unsplash.com',
+      'https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85',
   },
   {
     id: 'blazer-estructurado',
@@ -30,7 +30,7 @@ const products = [
     rating: '4.9',
     badge: 'SELECCIÓN',
     image:
-      'https://unsplash.com',
+      'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=900&q=85',
   },
   {
     id: 'bolso-urbano',
@@ -40,7 +40,7 @@ const products = [
     rating: '4.7',
     badge: 'ÚLTIMAS PIEZAS',
     image:
-      'https://unsplash.com',
+      'https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=85',
   },
   {
     id: 'pantalon-recto',
@@ -50,7 +50,7 @@ const products = [
     rating: '4.8',
     badge: 'FAVORITO',
     image:
-      'https://unsplash.com',
+      'https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=900&q=85',
   },
   {
     id: 'reloj-minimal',
@@ -60,7 +60,7 @@ const products = [
     rating: '4.9',
     badge: 'NUEVO',
     image:
-      'https://unsplash.com',
+      'https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=900&q=85',
   },
   {
     id: 'camiseta-esencial',
@@ -70,7 +70,7 @@ const products = [
     rating: '4.6',
     badge: 'ESENCIAL',
     image:
-      'https://unsplash.com',
+      'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85',
   },
   {
     id: 'sneakers-clean',
@@ -80,7 +80,7 @@ const products = [
     rating: '4.8',
     badge: 'NUEVO',
     image:
-      'https://unsplash.com',
+      'https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=900&q=85',
   },
 ]
 
