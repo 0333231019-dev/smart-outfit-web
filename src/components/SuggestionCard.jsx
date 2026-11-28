@@ -1,3 +1,5 @@
+import { useState } from 'react';
+
 const getFallbackGraphic = (title = '', category = '') => {
   const text = `${title} ${category}`.toLowerCase();
 
@@ -83,6 +85,7 @@ const getFallbackGraphic = (title = '', category = '') => {
 };
 
 const SuggestionCard = ({ item, isSelected, onToggle }) => {
+  const [imgError, setImgError] = useState(false);
   const numericPrice =
     typeof item.price === 'string'
       ? parseFloat(item.price.replace(/[^0-9.]/g, '')) || 0
@@ -90,6 +93,12 @@ const SuggestionCard = ({ item, isSelected, onToggle }) => {
 
   const title = item.name || item.nombre || 'Complemento';
   const category = item.category || item.categoria || 'Accesorio';
+  const image = typeof item.image === 'string' ? item.image : '';
+  const hasImage =
+    image.startsWith('http') &&
+    image !== 'https://unsplash.com' &&
+    image !== 'https://via.placeholder.com/150' &&
+    !imgError;
   const description =
     item.description || item.descripcion || 'Complemento recomendado para potenciar tu outfit.';
 
@@ -103,9 +112,19 @@ const SuggestionCard = ({ item, isSelected, onToggle }) => {
     >
       <div>
         <div className="relative h-36 w-full mb-3 overflow-hidden rounded-xl bg-gradient-to-br from-stone-100 to-zinc-200/70 flex items-center justify-center">
-          <div className="flex flex-col items-center justify-center">
-            {getFallbackGraphic(title, category)}
-          </div>
+          {hasImage ? (
+            <img
+              className="h-full w-full object-cover"
+              src={image}
+              alt={title}
+              loading="lazy"
+              onError={() => setImgError(true)}
+            />
+          ) : (
+            <div className="flex flex-col items-center justify-center">
+              {getFallbackGraphic(title, category)}
+            </div>
+          )}
 
           <span className="absolute top-2 left-2 bg-white/95 text-zinc-800 text-[10px] font-semibold uppercase tracking-wider px-2.5 py-0.5 rounded-full border border-zinc-200 shadow-2xs">
             {category}

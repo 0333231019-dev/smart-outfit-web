@@ -64,19 +64,22 @@
                     "id": "sug-f1",
                     "name": "Cinturón de cuero genuino",
                     "category": "Accesorios",
-                    "price": 790
+                    "price": 790,
+                    "image": "https://images.unsplash.com/photo-1664286074176-5206ee5dc878?auto=format&fit=crop&w=900&q=85"
                 },
                 {
                     "id": "sug-f2",
                     "name": "Corbata de seda italiana",
                     "category": "Accesorios",
-                    "price": 650
+                    "price": 650,
+                    "image": "https://images.unsplash.com/photo-1591729652476-e7f587578d9c?auto=format&fit=crop&w=900&q=85"
                 },
                 {
                     "id": "sug-f3",
                     "name": "Zapatos Derby de piel",
                     "category": "Calzado",
-                    "price": 2190
+                    "price": 2190,
+                    "image": "https://images.unsplash.com/photo-1668069226492-508742b03147?auto=format&fit=crop&w=900&q=85"
                 }
             ]
         },
@@ -88,19 +91,22 @@
                     "id": "sug-o1",
                     "name": "Portafolio ejecutivo para laptop",
                     "category": "Accesorios",
-                    "price": 1450
+                    "price": 1450,
+                    "image": "https://images.unsplash.com/photo-1763034179057-acad3a072568?auto=format&fit=crop&w=900&q=85"
                 },
                 {
                     "id": "sug-o2",
                     "name": "Mocasines de gamuza",
                     "category": "Calzado",
-                    "price": 1890
+                    "price": 1890,
+                    "image": "https://images.unsplash.com/photo-1616406432452-07bc5938759d?auto=format&fit=crop&w=900&q=85"
                 },
                 {
                     "id": "sug-o3",
                     "name": "Pañuelo de bolsillo lino",
                     "category": "Accesorios",
-                    "price": 390
+                    "price": 390,
+                    "image": "https://images.unsplash.com/photo-1705290304352-4beef0b626b3?auto=format&fit=crop&w=900&q=85"
                 }
             ]
         },
@@ -112,19 +118,22 @@
                     "id": "sug-s1",
                     "name": "Gorra estructurada minimal",
                     "category": "Accesorios",
-                    "price": 490
+                    "price": 490,
+                    "image": "https://images.unsplash.com/photo-1737666636073-f15d9762cf83?auto=format&fit=crop&w=900&q=85"
                 },
                 {
                     "id": "sug-s2",
                     "name": "Crossbody técnico negro",
                     "category": "Accesorios",
-                    "price": 950
+                    "price": 950,
+                    "image": "https://images.unsplash.com/photo-1793993554126-dab7c1b96421?auto=format&fit=crop&w=900&q=85"
                 },
                 {
                     "id": "sug-s3",
                     "name": "Pack calcetines altos rib",
                     "category": "Complementos",
-                    "price": 290
+                    "price": 290,
+                    "image": "https://images.unsplash.com/photo-1615486364462-ef6363adbc18?auto=format&fit=crop&w=900&q=85"
                 }
             ]
         },
@@ -136,19 +145,22 @@
                     "id": "sug-c1",
                     "name": "Lentes de sol acetato",
                     "category": "Accesorios",
-                    "price": 890
+                    "price": 890,
+                    "image": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?auto=format&fit=crop&w=900&q=85"
                 },
                 {
                     "id": "sug-c2",
                     "name": "Tote bag de lona pesada",
                     "category": "Accesorios",
-                    "price": 550
+                    "price": 550,
+                    "image": "https://images.unsplash.com/photo-1574365569389-a10d488ca3fb?auto=format&fit=crop&w=900&q=85"
                 },
                 {
                     "id": "sug-c3",
                     "name": "Cinturón tejido trenzado",
                     "category": "Accesorios",
-                    "price": 520
+                    "price": 520,
+                    "image": "https://images.unsplash.com/photo-1711443982852-b3df5c563448?auto=format&fit=crop&w=900&q=85"
                 }
             ]
         }

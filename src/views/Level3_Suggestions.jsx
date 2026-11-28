@@ -9,7 +9,8 @@ const FALLBACK_BY_PROFILE = {
       category: 'formal',
       price: 85.0,
       description: 'Cuero genuino negro con hebilla metálica pulida.',
-      image: 'https://unsplash.com',
+      image:
+        'https://images.unsplash.com/photo-1739473806843-a62db496bc2a?auto=format&fit=crop&w=900&q=85',
     },
     {
       id: 'f-2',
@@ -17,7 +18,8 @@ const FALLBACK_BY_PROFILE = {
       category: 'formal',
       price: 60.0,
       description: 'Corte estilizado ideal para camisas de vestir y blazers.',
-      image: 'https://unsplash.com',
+      image:
+        'https://images.unsplash.com/photo-1591729652476-e7f587578d9c?auto=format&fit=crop&w=900&q=85',
     },
     {
       id: 'f-3',
@@ -25,7 +27,8 @@ const FALLBACK_BY_PROFILE = {
       category: 'formal',
       price: 220.0,
       description: 'Esfera limpia con correa de cuero negro.',
-      image: 'https://unsplash.com',
+      image:
+        'https://images.unsplash.com/photo-1582150264904-e0bea5ef0ad1?auto=format&fit=crop&w=900&q=85',
     },
   ],
   sport: [
@@ -35,7 +38,8 @@ const FALLBACK_BY_PROFILE = {
       category: 'sport',
       price: 110.0,
       description: 'Compartimento ventilado y tela repelente al agua.',
-      image: 'https://unsplash.com',
+      image:
+        'https://images.unsplash.com/photo-1720911478715-8bef445c2522?auto=format&fit=crop&w=900&q=85',
     },
     {
       id: 'sp-2',
@@ -43,7 +47,8 @@ const FALLBACK_BY_PROFILE = {
       category: 'sport',
       price: 45.0,
       description: 'Secado rápido con ajuste ergonómico.',
-      image: 'https://unsplash.com',
+      image:
+        'https://images.unsplash.com/photo-1691256676359-20e5c6d4bc92?auto=format&fit=crop&w=900&q=85',
     },
     {
       id: 'sp-3',
@@ -51,7 +56,8 @@ const FALLBACK_BY_PROFILE = {
       category: 'sport',
       price: 150.0,
       description: 'Cronómetro y resistencia al sudor para entrenamiento.',
-      image: 'https://unsplash.com',
+      image:
+        'https://images.unsplash.com/photo-1599673476987-ca50550c4b9d?auto=format&fit=crop&w=900&q=85',
     },
   ],
   streetwear: [
@@ -61,7 +67,8 @@ const FALLBACK_BY_PROFILE = {
       category: 'streetwear',
       price: 75.0,
       description: 'Nylon impermeable con correa ajustable.',
-      image: 'https://unsplash.com',
+      image:
+        'https://images.unsplash.com/photo-1765114459508-2666016760af?auto=format&fit=crop&w=900&q=85',
     },
     {
       id: 's-2',
@@ -69,7 +76,8 @@ const FALLBACK_BY_PROFILE = {
       category: 'streetwear',
       price: 45.0,
       description: 'Algodón grueso con cierre metálico trasero.',
-      image: 'https://unsplash.com',
+      image:
+        'https://images.unsplash.com/photo-1737666636073-f15d9762cf83?auto=format&fit=crop&w=900&q=85',
     },
     {
       id: 's-3',
@@ -77,7 +85,8 @@ const FALLBACK_BY_PROFILE = {
       category: 'streetwear',
       price: 55.0,
       description: 'Eslabones plateados resistentes al agua.',
-      image: 'https://unsplash.com',
+      image:
+        'https://images.unsplash.com/photo-1710352461677-685d5c735212?auto=format&fit=crop&w=900&q=85',
     },
   ],
   casual: [
@@ -87,7 +96,8 @@ const FALLBACK_BY_PROFILE = {
       category: 'casual',
       price: 185.0,
       description: 'Diseño minimalista que combina con cualquier look.',
-      image: 'https://unsplash.com',
+      image:
+        'https://images.unsplash.com/photo-1600269452121-4f2416e55c28?auto=format&fit=crop&w=900&q=85',
     },
     {
       id: 'c-2',
@@ -95,7 +105,8 @@ const FALLBACK_BY_PROFILE = {
       category: 'casual',
       price: 65.0,
       description: 'Amplia y ligera para tus salidas diarias.',
-      image: 'https://unsplash.com',
+      image:
+        'https://images.unsplash.com/photo-1574365569389-a10d488ca3fb?auto=format&fit=crop&w=900&q=85',
     },
     {
       id: 'c-3',
@@ -103,7 +114,8 @@ const FALLBACK_BY_PROFILE = {
       category: 'casual',
       price: 89.0,
       description: 'Protección UV400 con marco ligero.',
-      image: 'https://unsplash.com',
+      image:
+        'https://images.unsplash.com/photo-1584036553516-bf83210aa16c?auto=format&fit=crop&w=900&q=85',
     },
   ],
 };
